@@ -1,27 +1,27 @@
-#summary Milestones for future Antville releases.
+# Milestones for future Antville releases.
 
 Currently, all schedules and all milestones are solely based on educated guesses and absolutely subject to change.
 
 *Table of Contents:*
 <wiki:toc />
 
-= Release 1.2 =
+## Release 1.2
 
 _Release date: 18 June 2010 – please refer to the [ChangeLog#Release_1.2 change log] for details._
 
-= Bugfix Release 1.2.1 =
+## Bugfix Release 1.2.1
 
 _Release date: 20 January 2011 – please refer to the [ChangeLog#Release_1.2.1 change log] for details._
 
-= Release 1.3 =
+## Release 1.3
 
 _Release date: 27 June 2011 – please refer to the [ChangeLog#Release_1.3 change log] for details._
 
-= Release 1.4 =
+## Release 1.4
 
 _Release date: 3 August 2013 – please refer to the [ChangeLog#Release_1.4 change log] for details._
 
-= Release 1.5 =
+## Release 1.5
 
  * ~~Prevent prefix/suffix parameter leaking~~ _Looking good, but hard to prevent generally_
  * ~~Redefine skin structure (new layout)~~
@@ -40,7 +40,7 @@ _Release date: 3 August 2013 – please refer to the [ChangeLog#Release_1.4 chan
  * ~~Integrate alternative markup for text editor (e.g. markdown)~~
  * ~~Re-enable color picker for layout settings (depends on browser support)~~
 
-= Release 1.6 =
+## Release 1.6
 
  * Refactor Metadata: add namespaces
  * Add JSON/Rest API for freeing GUI from Antville code
@@ -59,6 +59,6 @@ _Release date: 3 August 2013 – please refer to the [ChangeLog#Release_1.4 chan
  * Integrate remote uploads (files on another server)
  * Add playlist to embedded audio/video player
 
-= Release 1.618033989... (The Phinal Version φ)  =
+## Release 1.618033989... (The Phinal Version φ)
 
 Everything else :)
