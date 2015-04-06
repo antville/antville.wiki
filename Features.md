@@ -8,7 +8,7 @@ Basically, all you need is an operating system that supports Java 2 (Linux, Micr
 
  * Mass-hosting of weblogs – one Antville installation can easily host several thousands of sites
 
- * Numerous defineable weblog preferences:
+ * **Numerous defineable weblog preferences**
     * Title, tagline, number of stories to show on frontpage
     * Free language and timezone definition (weblogs can be “placed” in any timezone)
     * Date and time formats (10 long, 12 short)
@@ -16,7 +16,7 @@ Basically, all you need is an operating system that supports Java 2 (Linux, Micr
     * Limit the creation of stories, polls etc. to privileged members or allow it for every registered user
     * Option to define a callback URL to be invoked each time the site content has changed
 
- * Fully customizeable layout:
+ * **Fully customizeable layout**
     <!-- * Definition of colors using a popup color chooser including preview (no need to remember those hex codes) * Site and system administrators can create any number of different layouts and exchange them between different installations -->
     * Central font family and size definition
     * Every weblog consists of numerous _skins_ (HTML templates) for certain page parts, lists, editing forms etc.
@@ -24,7 +24,7 @@ Basically, all you need is an operating system that supports Java 2 (Linux, Micr
     * Each skin can be modified to the personal needs using a web based skin manager and editor; there is also a diff function which clearly displays which lines have been altered
     * Calendar-based and / or page navigation
 
- * Easy and flexible story management:
+ * **Easy and flexible story management**
     * Stories can be extended freely: by default stories and comments consist of predefined input fields, but one can easily add e.g. a teaser, summary or the like
     * Stories can be tagged
     * Stories can be saved offline, be published on the start page of a weblog or be set to appear hidden, being reachable via its URL or its tag(s) only.
@@ -33,62 +33,62 @@ Basically, all you need is an operating system that supports Java 2 (Linux, Micr
     * Backlink logging (referrers) for each story
     * Import and export stories as a Blogger export file (.xml) 
 
- * User comments
+ * **User comments**
     * By default any story can be commented by registered users
     * Comments can either appear as flat discussion (non threaded), two level deep ("simple threading") or with unlimited levels (the slashdot way)
     * Commenting can be disabled for single stories or for the whole weblog
 
- * Advanced image handling
+ * **Advanced image handling**
     * Images can either be uploaded or fetched from a URL
     * Automatic resizing and creation of thumbnail images
     * Images are organized in a separate pool for easy maintenance
     * Images can be embedded in any story, comment or skin either in full size or as thumbnail linking to the full size image
 
- * Easy file handling
+ * **Easy file handling**
     * Upload any type of file (eg. mp3, pdf, zip, html)
     * Files are organized in a separate pool for easy maintenance
     * Download counter for each file
     * Files can be embedded in any story, comment or skin
 
- * Polls
+ * **Polls**
     * Online polls can be created and managed in a separate pool for easy maintenance
     * Polls can be embedded in stories or skins
     * Only one vote per poll for each user, but users can change their vote in a poll as long as the poll is open for voting
     * Public list of all polls created within a weblog
 
- * Registration, login and password
+ * **Registration, login and password**
     * When the client permits the execution of JavaScript, the password is salted and encrypted before being sent to the server
     * All passwords are saved salted and encrypted in the DB
     * In case users forget their passwords, they can have a reset code being sent to their mail accounts 
     * Users just have to register once within each Antville installation
     * Automatic login using cookies (for increased security, they are tied to the IP address of the client)
 
- * Community features
+ * **Community features**
     * The list of recently updated sites can be integrated in the layout of every weblog
     * All users can subscribe to weblogs, i.e. add them to their shortlist
     * The subscriptions are ranked by their last update
     * Members can be contacted via a form that keeps the recipients e-mail address private
 
- * E-mail notification of changes
+ * **E-mail notification of changes**
 
- * Customizeable spam filter for referrers and backlinks
+ * **Customizeable spam filter for referrers and backlinks**
 
- * Multiple user groups: owners / administrators of a weblog can grant special rights to subscribers by simply assigning them to one of the groups “owners”, “managers” or “contributors”.
+ * **Multiple user groups:** owners / administrators of a weblog can grant special rights to subscribers by simply assigning them to one of the groups “owners”, “managers” or “contributors”.
 
- * List of the most read stories of a weblog 
+ * **List of the most read stories of a weblog**
 
- * Full text search functionality
+ * **Full text search functionality**
 
- * Support of various [application programming interfaces](https://antville.org/api); users can use other editors and services (e.g. w.bloggar) to post to their weblog
+ * **Support of various [application programming interfaces](https://antville.org/api)**; users can use other editors and services (e.g. w.bloggar) to post to their weblog
 
- * RSS 2.0 feeds
+ * **RSS 2.0 feeds**
     * Every weblog has RSS feeds containing just stories or stories and comments or just comments
     * On a per weblog basis, every tag has its own feed
     * Antville offers a root RSS feed containing a list of the recently updated weblogs
 
- * Virtual site hosting: provide weblogs under custom domains
+ * **Virtual site hosting:** provide weblogs under custom domains
 
- * System management
+ * **System management**
     * Web based system setup: define the language of an Antville installation, system e-mail address, disk quota per site etc.
     * Creation of new weblogs can be allowed for every registered user or limited in various ways:
        * Trusted users (system administrators can define who is a trusted user)
