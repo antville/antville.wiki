@@ -1,20 +1,20 @@
-User Documentation of the Connect Claustra.
-
-= Summary =
+_User Documentation of the Connect Claustra._
 
 The Antville Connect Claustra provides means to login to an Antville installation by using third-party services.
 
 Currently, the following services are supported:
 
- * [https://developers.facebook.com/docs/concepts/login/ Facebook]
- * [https://developers.google.com/accounts/docs/OAuth2 Google]
- * [http://dev.twitter.com/pages/sign_in_with_twitter Twitter]
+ * [Facebook](https://developers.facebook.com/docs/concepts/login/)
+ * [Google](https://developers.google.com/accounts/docs/OAuth2)
+ * [Twitter](http://dev.twitter.com/pages/sign_in_with_twitter)
 
 = Tutorial =
 
 If the Connect Claustra is available in an Antville installation the login page will list the available services:
 
-http://antville.googlecode.com/svn/wiki/images/connect/login.png
+![[images/connect/login.png]]
+
+(http://antville.googlecode.com/svn/wiki/images/connect/login.png)
 
 *Note:* If you already have an account at the Antville installation it is suggested to login one more time with the usual credentials and not use any of the connect links, yet. 
 
