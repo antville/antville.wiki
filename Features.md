@@ -1,4 +1,4 @@
-The almost complete and pretty long list of Antville features.
+_The almost complete and pretty long list of Antville features._
 
 There are various ways to install and run Antville: starting with the all-in-one package [[AntClick]] which contains everything you need for testing ([Webserver](http://mortbay.org/jetty/), [Application server](http://helma.org/), [embedded database](http://www.h2database.com/)) – _just unzip the files and start_ – up to the “industrial strength” setup using [Apache Webserver](http://httpd.apache.org/) (or any other capable of running servlets or proxying services) and an external relational DBMS (e.g. [MySQL](http://www.mysql.com) or [PostgreSQL](http://www.postgresql.org/)). 
 
