@@ -17,7 +17,7 @@ Antville features the whole set of functionality needed for weblogs plus a numbe
 
 Yes and no: Antville is the name of the software, but Antville.org in fact is set up as a weblog hosting service. We have decided to freeze the amount of weblogs at Antville.org end of 2002<sup>1</sup>, mainly because of the incentive to keep the service free of charge and to avoid running into performance troubles again. This was not a light-hearted decision but as the software is open source, anyone who wants to run a weblog hosting service can do so. _You can do it, too!_
 
-== Can I install and run Antville on my own computer? ==
+### Can I install and run Antville on my own computer?
 
 Antville and Helma both run on top of any operating system that supports Java 2 (Linux, Mac OS X, Windows 2000/XP/Vista/7). Thus, provided that you already have Helma Object Publisher running on your machine, simply [http://code.google.com/p/antville/downloads download the latest release] and follow the instructions in the [INSTALL file](https://github.com/antville/antville/blob/master/INSTALL.md).
 
@@ -104,7 +104,7 @@ If you enable the compatibility layer a convert action will be added to the layo
 
 Here is kind of a “right people, right place” answer: once upon a time... Robert Gaggl and Hannes Wallnöfer were sitting in a bar, having a drink and talking about a weblog application as a “showcase” for [http://Helma.org Helma Object Publisher], a scriptable and open-source web application server written in Java. The original commit of Antville took place on 18 of June 2001 and therefore marks the official day of birth. The event could not have taken place without the assistance of Tobi Schäfer completing the developer’s team at that time.
 
-# What have been the reasons to start the project?
+### What have been the reasons to start the project?
 
 Recall 2001. At this time Blogger.com (not yet acquired by [Google](http://www.blogger.com/about/blogger_google_faq.pyra) but maintained by a company called Pyra labs which was in fact negotiating with [Trellix](http://www.danbricklin.com/log/blogger.htm)) had some serious financing and performance problems due to the growing numbers of users.
 
