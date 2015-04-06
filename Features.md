@@ -17,9 +17,8 @@ Basically, all you need is an operating system that supports Java 2 (Linux, Micr
     * Option to define a callback URL to be invoked each time the site content has changed
 
  * Fully customizeable layout:
-    <!-- * Definition of colors using a popup color chooser including preview (no need to remember those hex codes) -->
+    <!-- * Definition of colors using a popup color chooser including preview (no need to remember those hex codes) * Site and system administrators can create any number of different layouts and exchange them between different installations -->
     * Central font family and size definition
-    <!-- * Site and system administrators can create any number of different layouts and exchange them between different installations -->
     * Every weblog consists of numerous _skins_ (HTML templates) for certain page parts, lists, editing forms etc.
     * Users can choose from a rich set of [macros](http://macros.antville.org), special tags that can be embedded in skins, stories, comments etc., to further customize the layout and structure of a weblog
     * Each skin can be modified to the personal needs using a web based skin manager and editor; there is also a diff function which clearly displays which lines have been altered
