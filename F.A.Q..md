@@ -2,20 +2,17 @@ _Not infrequently asked questions about Antville._
 
 This is a list of questions being asked from time to time (but then again probably a better term would be _not infrequently asked questions_), or questions some of the developers simply fantasized they should be asked once in a lifetime, or questions that in fact had to be invented because the answer was already there and it was considered necessary to make it public.
 
-*Table of Contents:*
-<wiki:toc max_depth="2" />
-
 ## General Questions
 
 ### What are the features of Antville?
 
 _(Note: This section needs an update.)_
 
-Antville features the whole set of functionality needed for weblogs plus a number of advanced possibilities that make it distinguishable, eg. it supports _any_ language, the structure of stories can be changed freely (no more limitation to just a title and a text body), stories can be labelled with multiple tags, it provides many options for image and file handling, has a simple search engine integrated, comes with RSS feeds, user management and so on... Antville’s [AntvilleFeatures list of features] is long, but the best thing is: even it offers all these possibilities it is still designed in a way that makes it easy to use.
+Antville features the whole set of functionality needed for weblogs plus a number of advanced possibilities that make it distinguishable, eg. it supports _any_ language, the structure of stories can be changed freely (no more limitation to just a title and a text body), stories can be labelled with multiple tags, it provides many options for image and file handling, has a simple search engine integrated, comes with RSS feeds, user management and so on... Antville’s [list of features](https://github.com/antville/antville/wiki/Features) is long, but the best thing is: even it offers all these possibilities it is still designed in a way that makes it easy to use.
 
 ### Is Antville a weblog hosting service?
 
-Yes and no: Antville is the name of the software, but Antville.org in fact is set up as a weblog hosting service. We have decided to freeze the amount of weblogs at Antville.org end of 2002<sup>1</sup>, mainly because of the incentive to keep the service free of charge and to avoid running into performance troubles again. This was not a light-hearted decision but as the software is open source, anyone who wants to run a weblog hosting service can do so. _You can do it, too!_
+Yes and no: Antville is the name of the software, but Antville.org in fact is set up as a weblog hosting service. We have decided to freeze the amount of weblogs at Antville.org end of 2002<sup><a href='#footnote-1'>1</a></sup>, mainly because of the incentive to keep the service free of charge and to avoid running into performance troubles again. This was not a light-hearted decision but as the software is open source, anyone who wants to run a weblog hosting service can do so. _You can do it, too!_
 
 ### Can I install and run Antville on my own computer?
 
@@ -115,4 +112,4 @@ Furthermore, most of the other weblog services were considered far too complicat
 Last but not least, Helma Object Publisher itself has a long tradition as underlying application server for weblogs: it was used to maintain the [collaborative weblog](http://replay.waybackmachine.org/20010721200619/http://classic.helma.at/) formerly known as Helma in 1998.
 
 ***
-<sup>1</sup> In the meantime new weblogs can be created by every registered user again.
+<a id='#footnote-1'><sup>1</sup> In the meantime new weblogs can be created by every registered user again.
