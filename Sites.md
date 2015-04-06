@@ -19,7 +19,7 @@ I found many of these sites via an “elaborate” [Google search](http://www.go
  * [typolis](http://typolis.net)
  * [weblogs.at](http://weblogs.at)
 
-<wiki:comment>
+<!--
 A List of Antville installations that ceased service
 (for internal use, e.g. checking if one of them wondrously resurrected:)
 
@@ -54,4 +54,4 @@ A List of Antville installations that ceased service
  * [http://www.nullinator.net Synergetic Cyberabad], ceased service
  * [http://blog.subnet.at subnet blogspace], ceased service
  * [http://ires.falmouth.ac.uk/inet University College of Falmouth], research in interactive art & design (unreachable)
-</wiki:comment>
+-->
