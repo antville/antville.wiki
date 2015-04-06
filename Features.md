@@ -4,9 +4,9 @@ There are various ways to install and run Antville: starting with the all-in-one
 
 Basically, all you need is an operating system that supports Java 2 (Linux, Microsoft Windows, Mac OS X or the like) and the Java installation of course.
 
- * Simple and fast creation of weblogs (it really takes just two clicks!)
+ * **Simple and fast creation of weblogs** (it really takes just two clicks!)
 
- * Mass-hosting of weblogs – one Antville installation can easily host several thousands of sites
+ * **Mass-hosting of weblogs** – one Antville installation can easily host several thousands of sites
 
  * **Numerous defineable weblog preferences**
     * Title, tagline, number of stories to show on frontpage
