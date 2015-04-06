@@ -6,9 +6,9 @@
 **Wiki Pages**
 * [[AntClick]]
 * [[F.A.Q.]]
-* Features
-* Sites
-* Stop The Press!
+* [[Features]]
+* [[Sites]]
+* [[Stop The Press]]
 
 **Project Blogs**
 * [About Antville](https://about.antville.org)
