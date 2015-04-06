@@ -1,6 +1,6 @@
 **Quick Downloads**
-* [AntClick 1.4](https://github.com/antville/antville/releases/download/release-1.4/antclick-1.4.zip)
-* [Antville 1.4](https://github.com/antville/antville/releases/download/release-1.4/antville-1.4.tbz)
+* [AntClick 1.4](https://github.com/antville/antville/releases/download/release-1.4/antclick-1.4.zip) (.zip)
+* [Antville 1.4](https://github.com/antville/antville/releases/download/release-1.4/antville-1.4.tbz) (.tbz)
 * [All Releases](https://github.com/antville/antville/releases)
 
 **Wiki Pages**
