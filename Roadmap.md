@@ -4,19 +4,19 @@ Currently, all schedules and all milestones are solely based on educated guesses
 
 ## Release 1.2
 
-_Release date: 18 June 2010 – please refer to the [change log](https://github.com/antville/antville/releases/tag/release-1.2) for details._
+_[Release date: 18 June 2010](https://github.com/antville/antville/releases/tag/release-1.2)_
 
 ## Bugfix Release 1.2.1
 
-_Release date: 20 January 2011 – please refer to the [change log](https://github.com/antville/antville/releases/tag/release-1.2.1) for details._
+_[Release date: 20 January 2011](https://github.com/antville/antville/releases/tag/release-1.2.1)_
 
 ## Release 1.3
 
-_Release date: 27 June 2011 – please refer to the [change log](https://github.com/antville/antville/releases/tag/release-1.3) for details._
+_[Release date: 27 June 2011](https://github.com/antville/antville/releases/tag/release-1.3)_
 
 ## Release 1.4
 
-_Release date: 3 August 2013 – please refer to the [change log](https://github.com/antville/antville/releases/tag/release-1.4) for details._
+_[Release date: 3 August 2013](https://github.com/antville/antville/releases/tag/release-1.4)_
 
 ## Release 1.5
 
