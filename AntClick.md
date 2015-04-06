@@ -17,4 +17,4 @@ We warmly welcome your feedback! Please let us know what you think of the softwa
 via the developers mailing list or by posting to the [support blog](https://help.antville.org), noting your version number of AntClick. In case you find a bug, an entry at the [issue tracker](https://github.com/antville/antville/issues) would be appreciated.
 
 ***
-<sup>1</sup>) Please be aware that AntClick may not be suitable for production purposes.</small>
+<p style='font-size: 0.8em; color: #ccc;'><sup>1</sup> Please be aware that AntClick may not be suitable for production purposes.</p>
