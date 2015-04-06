@@ -8,7 +8,7 @@ Currently, the following services are supported:
  * [Google](https://developers.google.com/accounts/docs/OAuth2)
  * [Twitter](http://dev.twitter.com/pages/sign_in_with_twitter)
 
-= Tutorial =
+## Tutorial
 
 If the Connect Claustra is available in an Antville installation the login page will list the available services:
 
@@ -30,7 +30,7 @@ You now should be logged in and the profile page should reflect the services you
 
 If you want to disconnect your account from any chosen service – e.g. because you want to connect a different account with the service – simply click the corresponding “Disconnect from...” link.
 
-= Integration =
+## Integration
 
 To enable the claustra to your own Antville installation you need to add the connect repository to the code. You can achieve this by adding 
 
@@ -46,13 +46,13 @@ Furthermore, you need to obtain an application identifier and API key for the de
  * connect.google.id
  * connect.google.key
 
-= Privacy =
+## Privacy
 
 The Antville installation only stores a minimum of information retrieved from any of the third-party service. This compasses the unique identifier of the service account as well as – if available and not already defined in the Antville profile – the corresponding e-mail address and profile URL.
 
 Access to any further data or your content is neither required nor is any of such stored in the Antville database.
 
-= Known issues =
+## Known issues
 
  * This claustra does not work with custom domains because the APIs generally come with a single domain policy.
  * Twitter does not provide an e-mail address via the current API. Thus, the installation’s default e-mail address is used and needs to be changed manually. Please do this or you will not be able to receive any notification messages, otherwise.
