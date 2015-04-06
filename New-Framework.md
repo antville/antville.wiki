@@ -1,4 +1,4 @@
-Details of changes in Antville's basement
+_Details of changes in Antville's basement._
 
  * Naming conventions
  * create(), edit() and update() methods
