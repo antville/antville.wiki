@@ -112,4 +112,4 @@ Furthermore, most of the other weblog services were considered far too complicat
 Last but not least, Helma Object Publisher itself has a long tradition as underlying application server for weblogs: it was used to maintain the [collaborative weblog](http://replay.waybackmachine.org/20010721200619/http://classic.helma.at/) formerly known as Helma in 1998.
 
 ***
-<a id='footnote-1'><sup>1</sup> In the meantime new weblogs can be created by every registered user again.
+<a name='footnote-1'><sup>1</sup> In the meantime new weblogs can be created by every registered user again.
