@@ -65,7 +65,7 @@ Of course it does! Well, if your language is not included in the list of support
 
 ### The translation of Antville in my language sucks, what can I do?
 
-Please help improving the translations of Antville. The [translation tutorial|(https://github.com/antville/antville/wiki/Translating-Antville) guides you through the process, step by step.
+Please help improving the translations of Antville. The [translation tutorial](https://github.com/antville/antville/wiki/Translating-Antville) guides you through the process, step by step.
 
 ### I am already running an Antville installation. How do I upgrade?
 
@@ -99,7 +99,7 @@ If you enable the compatibility layer a convert action will be added to the layo
 
 ### How did you start working on Antville?
 
-Here is kind of a “right people, right place” answer: once upon a time... Robert Gaggl and Hannes Wallnöfer were sitting in a bar, having a drink and talking about a weblog application as a “showcase” for [http://Helma.org Helma Object Publisher], a scriptable and open-source web application server written in Java. The original commit of Antville took place on 18 of June 2001 and therefore marks the official day of birth. The event could not have taken place without the assistance of Tobi Schäfer completing the developer’s team at that time.
+Here is kind of a “right people, right place” answer: once upon a time... Robert Gaggl and Hannes Wallnöfer were sitting in a bar, having a drink and talking about a weblog application as a “showcase” for [Helma Object Publisher](http://helma.org), a scriptable and open-source web application server written in Java. The original commit of Antville took place on 18 of June 2001 and therefore marks the official day of birth. The event could not have taken place without the assistance of Tobi Schäfer completing the developer’s team at that time.
 
 ### What have been the reasons to start the project?
 
