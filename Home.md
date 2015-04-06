@@ -10,7 +10,7 @@ Antville itself is written in JavaScript and scales very well up to several thou
 
 **4 April 2015** …looks like rather sooner: already moved the source code and issues, now starting to move the wiki pages to [GitHub](https://github.com/antville/antville)!
 
-**12 March 2015** So we are going to [move away](http://google-opensource.blogspot.co.at/2015/03/farewell-to-google-code.html) our code from this site, obviously… Sooner or later this year, I estimate.
+**12 March 2015** So we are going to [move away](http://google-opensource.blogspot.co.at/2015/03/farewell-to-google-code.html) our code from Google Code, obviously… Sooner or later this year, I estimate.
 
 **27 June 2014** We migrated the source code repository at Google Code from Subversion to Git. After trying out [Git’s own SVN conversion tool](https://www.kernel.org/pub/software/scm/git/docs/git-svn.html) as well as [Git2SVN](https://github.com/nirvdrum/svn2git) and experiencing some issues with revisions 700—866, 3769 and 3770 we did not get any errors with a tool called [SubGit](http://subgit.com) – which does not have to mean the issues are really resolved but it provided the easiest approach and the most appealing result.
 
