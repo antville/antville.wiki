@@ -6,7 +6,7 @@ Antville itself is written in JavaScript and scales very well up to several thou
 
 ## Activity Log
 
-**6 April 2015** Aaaaand we are as good as gone: https://github.com/antville/antville/wiki
+**6 April 2015** Aaaaand we are as good as gone from Google Code: the [Wiki pages have arrived at GitHub](https://github.com/antville/antville/wiki), safely and refreshed.
 
 **4 April 2015** …looks like rather sooner: already moved the source code and issues, now starting to move the wiki pages to [GitHub](https://github.com/antville/antville)!
 
