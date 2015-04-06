@@ -3,7 +3,9 @@
 An incomplete collection of articles about or mentioning Antville published in online magazines.
 
  * [Von Abmahnung bis Zitterwolf: Kleines Lexikon des Bloggens](https://www.spiegel.de/netzwelt/web/von-abmahnung-bis-zitterwolf-kleines-lexikon-des-bloggens-a-906389.html) ([PDF](files/20130618-spon.pdf)); Ole Reißmann’s “Little Dictionary of Blogging”. Spiegel Online, 18 June 2013. _(German)_
- * [http://www.computerwoche.de/a/10-blogsysteme-im-test,2519819,3 10 Blogsysteme im Test] ([http://antville.googlecode.com/svn/wiki/files/20120815-computerwoche.pdf PDF]); “Platz 7 – Antville.org: Die Queen Mum der Blogdienste”. Computerwoche, 15 August 2012. _(German)_
+
+ * [10 Blogsysteme im Test](http://www.computerwoche.de/a/10-blogsysteme-im-test,2519819,3) ([PDF](files/20120815-computerwoche.pdf)); “Platz 7 – Antville.org: Die Queen Mum der Blogdienste”. Computerwoche, 15 August 2012. _(German)_
+
  * [https://www.spiegel.de/netzwelt/web/0,1518,767844,00.html Blog-Tipps: Mein kleiner Ameisenhügel] ([https://antville.googlecode.com/svn/wiki/files/20110612-spon.pdf PDF]); Ole Reißmann recommends “Meine Kleine Stadt” and “Videos Antville” with kudos to the “Mother of All German Weblog Platforms”. Spiegel Online, 12 June 2011. _(German)_
  * [http://bits.blogs.nytimes.com/2009/05/15/curating-the-best-of-the-web-video/ Curating the Best of the Web: Video] ([https://antville.googlecode.com/svn/wiki/files/20090515-nyt.pdf PDF]); Jenny Wortham recommends videos.antville.org as “quirky pool of recent indie-rock videos and a fantastic mixture of remixes and mash-ups culled from the Web”. New York Times, 15 May 2009.
  * [http://www.fuzo-archiv.at/artikel/207170v2 Unser Eigenheim im Web] ([https://antville.googlecode.com/svn/wiki/files/20070717-futurezone.pdf PDF]); about Antville Summer Of Code. ORF.at Futurezone, 17 July 2007. _(German)_
