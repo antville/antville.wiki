@@ -1,4 +1,4 @@
-The lightweight all-in-one package which contains everything you need...
+_The lightweight all-in-one package which contains everything you need..._
 
 ...to run Antville on your computer<sup>1</sup> with least effort, that is: [http://jetty.codehaus.org/jetty webserver], [http://helma.org application server], [http://www.h2database.com embedded database] and of course the Antville code, already pre-configured. 
 
