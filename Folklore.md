@@ -1,6 +1,6 @@
 _From Beyond Antville’s Subconscious Memory._
 
-## URLs of former project sites ==
+## URLs of former project sites
 
  * http://project1.antville.org (2001–2003)
  * http://project2.antville.org (2003–2007)
