@@ -3,7 +3,7 @@
 * [Antville 1.4](https://github.com/antville/antville/releases/download/release-1.4/antville-1.4.tbz) .tbz
 * [All Releases…](https://github.com/antville/antville/releases)
 
-**Wiki Pages**
+**Selected Wiki Pages**
 * [[AntClick]]
 * [[F.A.Q.]]
 * [[Features]]
