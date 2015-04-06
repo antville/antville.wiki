@@ -16,7 +16,7 @@ Yes and no: Antville is the name of the software, but Antville.org in fact is se
 
 ### Can I install and run Antville on my own computer?
 
-Antville and Helma both run on top of any operating system that supports Java 2 (Linux, Mac OS X, Windows 2000/XP/Vista/7). Thus, provided that you already have Helma Object Publisher running on your machine, simply [http://code.google.com/p/antville/downloads download the latest release] and follow the instructions in the [INSTALL file](https://github.com/antville/antville/blob/master/INSTALL.md).
+Antville and Helma both run on top of any operating system that supports Java 2 (Linux, Mac OS X, Windows 2000/XP/Vista/7). Thus, provided that you already have Helma Object Publisher running on your machine, simply [download the latest release](https://github.com/antville/antville/releases) and follow the instructions in the [INSTALL file](https://github.com/antville/antville/blob/master/INSTALL.md).
 
 For your personal setup or if you just want to give Antville a try, anyway, we provide a standalone distribution called [AboutAntclick AntClick] which contains everything you need (except Java): Helma, Antville, a web server and a relational database. It is really easy to install and just takes a click to start it, all of the configuration can be done from within your browser.
 
