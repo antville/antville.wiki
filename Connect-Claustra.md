@@ -12,15 +12,13 @@ Currently, the following services are supported:
 
 If the Connect Claustra is available in an Antville installation the login page will list the available services:
 
-![[images/connect/login.png]]
-
-(http://antville.googlecode.com/svn/wiki/images/connect/login.png)
+[[images/connect/login.png]]
 
 *Note:* If you already have an account at the Antville installation it is suggested to login one more time with the usual credentials and not use any of the connect links, yet. 
 
 Then, you can connect your Antville account with any of the services from within the profile page:
 
-http://antville.googlecode.com/svn/wiki/images/connect/profile.png
+[[images/connect/profile.png]]
 
 Alternatively, you can enter your credentials in the login form and then click the desired “Login with...” link; if the entered username and password match an Antville account the latter will be used for connecting with the service.
 
@@ -36,8 +34,8 @@ If you want to disconnect your account from any chosen service – e.g. because 
 
 To enable the claustra to your own Antville installation you need to add the connect repository to the code. You can achieve this by adding 
 
- * {{{app.addRepository('/../extra/connect');}}} to the file Global.js or
- * {{{antville.repository.9 = ./apps/antville/extra/connect}}} to the file apps.properties
+ * `app.addRepository('/../extra/connect');` to the file Global.js or
+ * `antville.repository.9 = ./apps/antville/extra/connect` to the file apps.properties
 
 Furthermore, you need to obtain an application identifier and API key for the desired domain for each service. These then define the following properties in the app.properties file:
 
@@ -50,7 +48,7 @@ Furthermore, you need to obtain an application identifier and API key for the de
 
 = Privacy =
 
-The Antville installation only stores a minimum of information retrieved from any of the third-party servicea. This compasses the unique identifier of the service account as well as – if available and not already defined in the Antville profile – the corresponding e-mail address and profile URL.
+The Antville installation only stores a minimum of information retrieved from any of the third-party service. This compasses the unique identifier of the service account as well as – if available and not already defined in the Antville profile – the corresponding e-mail address and profile URL.
 
 Access to any further data or your content is neither required nor is any of such stored in the Antville database.
 
