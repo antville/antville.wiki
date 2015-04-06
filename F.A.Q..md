@@ -12,7 +12,7 @@ Antville features the whole set of functionality needed for weblogs plus a numbe
 
 ### Is Antville a weblog hosting service?
 
-Yes and no: Antville is the name of the software, but Antville.org in fact is set up as a weblog hosting service. We have decided to freeze the amount of weblogs at Antville.org end of 2002<sup><a href='#footnote-1'>1</a></sup>, mainly because of the incentive to keep the service free of charge and to avoid running into performance troubles again. This was not a light-hearted decision but as the software is open source, anyone who wants to run a weblog hosting service can do so. _You can do it, too!_
+Yes and no: Antville is the name of the software, but Antville.org in fact is set up as a weblog hosting service. We have decided to freeze the amount of weblogs at Antville.org end of 2002<sup><a href='#footnote-1'>[1]</a></sup>, mainly because of the incentive to keep the service free of charge and to avoid running into performance troubles again. This was not a light-hearted decision but as the software is open source, anyone who wants to run a weblog hosting service can do so. _You can do it, too!_
 
 ### Can I install and run Antville on my own computer?
 
@@ -112,4 +112,4 @@ Furthermore, most of the other weblog services were considered far too complicat
 Last but not least, Helma Object Publisher itself has a long tradition as underlying application server for weblogs: it was used to maintain the [collaborative weblog](http://replay.waybackmachine.org/20010721200619/http://classic.helma.at/) formerly known as Helma in 1998.
 
 ***
-<a id='#footnote-1'><sup>1</sup> In the meantime new weblogs can be created by every registered user again.
+<a id='footnote-1'><sup>1</sup> In the meantime new weblogs can be created by every registered user again.
