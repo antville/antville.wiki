@@ -1,9 +1,6 @@
-# Milestones for future Antville releases.
+_Milestones for future Antville releases._
 
 Currently, all schedules and all milestones are solely based on educated guesses and absolutely subject to change.
-
-*Table of Contents:*
-<wiki:toc />
 
 ## Release 1.2
 
