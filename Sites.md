@@ -1,23 +1,23 @@
-A list of sites based on Antville.
+_A list of sites based on Antville._
 
 This is a list of servers hosting Antville installations. Most of them provide a number of individual weblogs sizing from 10 up to several thousands. Ie. if you multiply the list count with an average 500 you might get an impression of quite a nice and large network of Antville weblogs out there.
 
-I found many of these sites via a [http://www.google.com/search?q=%22made+with+antville%22+-antville.org+-blogger.de+-twoday.net Google search]. If you are using Antville or missing a site in this list, please drop us a comment here or a note to the [http://groups.google.com/group/antville-user Antville user's mailing-list].
+I found many of these sites via an “elaborate” [Google search](http://www.google.com/search?q=%22made+with+antville%22+-antville.org+-blogger.de+-twoday.net). If you are using Antville or missing a site in this list, please drop us a note via mail@antville.org.
 
- * [http://www.alphazoo.at AlphaZoo] (practically no space for photos)
- * [http://www.antville.org antville.org], the original Antville hosting and test site
- * [http://blogger.de blogger.de]
- * [http://weblogs.brandnews.at brand:news]
- * [http://collabor.idv.edu Collabor Lernblog], University of Linz in cooperation with FHTW Berlin and University of Salzburg
- * [http://blog.gartenkinder.org Gartenkinder e.V.], members only
- * [http://www.monoblog.ch/ Monoblog]
- * [http://mywoman.at mywoman], by an Austrian women's magazine
- * [http://nomatic.org nomatic.org]
- * [http://blog.pixelboxx.com Pixelboxx]
- * [http://jugendserver.spinnenwerk.de/spinnix Spinnix]
- * [http://www.twoday.net/ twoday.net]
- * [http://typolis.net typolis]
- * [http://weblogs.at weblogs.at]
+ * [AlphaZoo](http://www.alphazoo.at) (practically no space for photos)
+ * [antville.org](http://www.antville.org), the original Antville hosting and test site
+ * [blogger.de](http://blogger.de)
+ * [brand:news](http://weblogs.brandnews.at)
+ * [Collabor Lernblog](http://collabor.idv.edu), University of Linz in cooperation with FHTW Berlin and University of Salzburg
+ * [Gartenkinder e.V.](http://blog.gartenkinder.org), members only
+ * [Monoblog](http://www.monoblog.ch/)
+ * [mywoman](http://mywoman.at), by an Austrian women's magazine
+ * [nomatic.org](http://nomatic.org)
+ * [Pixelboxx](http://blog.pixelboxx.com)
+ * [Spinnix](http://jugendserver.spinnenwerk.de/spinnix)
+ * [twoday.net](http://www.twoday.net/)
+ * [typolis](http://typolis.net)
+ * [weblogs.at](http://weblogs.at)
 
 <wiki:comment>
 A List of Antville installations that ceased service
