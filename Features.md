@@ -1,6 +1,8 @@
 The almost complete and pretty long list of Antville features.
 
-There are various ways to install and run Antville: starting with the all-in-one package [http://code.google.com/p/antville/downloads/list AntClick] which contains everything you need for testing ([http://mortbay.org/jetty/ Webserver], [http://helma.org/ Application server], [http://www.h2database.com/ embedded database]) - just unzip the files and start - up to the "industrial strength" setup using [http://httpd.apache.org/ Apache Webserver] (or any other capable of running servlets) and an external relational DBMS ([http://www.mysql.com MySQL], [http://www.postgresql.org/  PostgreSQL]). Basically all you need is an operating system that supports Java 2 (Linux, Microsoft Windows, Mac OS X or the like) and the Java installation of course.
+There are various ways to install and run Antville: starting with the all-in-one package [[AntClick]] which contains everything you need for testing ([Webserver](http://mortbay.org/jetty/), [Application server](http://helma.org/), [embedded database](http://www.h2database.com/)) - _just unzip the files and start_ - up to the “industrial strength” setup using [Apache Webserver](http://httpd.apache.org/) (or any other capable of running servlets or proxying services) and an external relational DBMS (e.g. [MySQL](http://www.mysql.com) or [PostgreSQL](http://www.postgresql.org/)). 
+
+Basically, all you need is an operating system that supports Java 2 (Linux, Microsoft Windows, Mac OS X or the like) and the Java installation of course.
 
  * Simple and fast creation of weblogs (it really takes just two clicks!)
 
@@ -8,14 +10,14 @@ There are various ways to install and run Antville: starting with the all-in-one
 
  * Numerous defineable weblog preferences
     * Title, tagline, number of stories to show on frontpage
-    * Free language and timezone definition (weblogs can be "placed" in any timezone)
+    * Free language and timezone definition (weblogs can be “placed” in any timezone)
     * Date and time formats (10 long, 12 short)
-    * Weblogs can be either public or private, ie. accessible only for owners / administrators or privileged members of a weblog
+    * Weblogs can be either public or private, i.e. accessible only for owners / administrators or privileged members of a weblog
     * Limit the creation of stories, polls etc. to privileged members or allow it for every registered user
     * Option to define a callback URL to be invoked each time the site content has changed
 
- * Fully customizeable layout<wiki:comment>
-    * Definition of colors using a popup color chooser including preview (no need to remember those hex codes)</wiki:comment>
+ * Fully customizeable layout
+    <!-- * Definition of colors using a popup color chooser including preview (no need to remember those hex codes) -->
     * Central font family and size definition
     * Site and system administrators can create any number of different layouts and exchange them between different installations
     * Every weblog consists of numerous _skins_ (HTML templates) for certain page parts, lists, editing forms etc.
