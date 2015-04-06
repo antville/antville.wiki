@@ -10,6 +10,7 @@
 * [Ancient Project Weblog](https://project1.antville.org/)
 
 **External Links**
+* API Reference
 * [Antville.org](https://antville.org)
 * [Helma Object Publisher](http://helma.org)
 * [German Wikipedia Entry](https://de.wikipedia.org/wiki/Antville)
