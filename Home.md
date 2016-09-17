@@ -6,6 +6,8 @@ Antville itself is written in JavaScript and scales very well up to several thou
 
 ## Activity Log
 
+**10 Aug 2015** Release of [version 1.5](https://github.com/antville/antville/releases/tag/release-1.5) of Antville and AntClick.
+
 **6 April 2015** Aaaaand we are as good as gone from Google Code: the [Wiki pages have arrived at GitHub](https://github.com/antville/antville/wiki), safely and refreshed.
 
 **4 April 2015** …looks like rather sooner: already moved the source code and issues, now starting to move the wiki pages to [GitHub](https://github.com/antville/antville)!
