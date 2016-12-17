@@ -22,9 +22,5 @@ API Reference
 [Helma Object Publisher](http://helma.org)  
 [German Wikipedia Entry](https://de.wikipedia.org/wiki/Antville)  
 
-**Mailing Lists**  
-[Antville Developers](http://groups.google.com/group/antville-dev)  
-[Automatic Change Log](http://groups.google.com/group/antville-log)  
-
 **Code License**  
 [Apache License 2.0](https://github.com/antville/antville/blob/master/legal/antville.txt)
