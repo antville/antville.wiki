@@ -2,6 +2,8 @@ _Antville in the media._
 
 An incomplete collection of articles about or mentioning Antville published in online magazines.
 
+ * **[Feuerzeug, Du](https://volltext.merkur-zeitschrift.de/article/mr_2017_03_0062-0068_0062_01)** ([PDF](files/20170301-merkur.pdf)). A literary column about blogging now and then. Merkur issue 814, März 2017, pp 62–68. _(German)_
+
  * **[Von Abmahnung bis Zitterwolf: Kleines Lexikon des Bloggens](https://www.spiegel.de/netzwelt/web/von-abmahnung-bis-zitterwolf-kleines-lexikon-des-bloggens-a-906389.html)** ([PDF](files/20130618-spon.pdf)). Ole Reißmann’s “Little Dictionary of Blogging”. Spiegel Online, 18 June 2013. _(German)_
 
  * **[10 Blogsysteme im Test](http://www.computerwoche.de/a/10-blogsysteme-im-test,2519819,3)** ([PDF](files/20120815-computerwoche.pdf)). “Platz 7 – Antville.org: Die Queen Mum der Blogdienste”. Computerwoche, 15 August 2012. _(German)_
