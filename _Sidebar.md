@@ -1,6 +1,6 @@
 **Quick Downloads**  
-[AntClick 1.4](https://github.com/antville/antville/releases/download/release-1.4/antclick-1.4.zip) .zip  
-[Antville 1.4](https://github.com/antville/antville/releases/download/release-1.4/antville-1.4.tbz) .tbz  
+[AntClick 1.5](https://github.com/antville/antville/releases/download/release-1.5/antclick-1.5.zip) .zip  
+[Antville 1.5](https://github.com/antville/antville/releases/download/release-1.5/antville-1.5.tbz) .tbz  
 [All Releases…](https://github.com/antville/antville/releases)
 
 **Selected Wiki Pages**  
@@ -21,10 +21,6 @@ API Reference
 [Antville.org](https://antville.org)  
 [Helma Object Publisher](http://helma.org)  
 [German Wikipedia Entry](https://de.wikipedia.org/wiki/Antville)  
-
-**Mailing Lists**  
-[Antville Developers](http://groups.google.com/group/antville-dev)  
-[Automatic Change Log](http://groups.google.com/group/antville-log)  
 
 **Code License**  
 [Apache License 2.0](https://github.com/antville/antville/blob/master/legal/antville.txt)
