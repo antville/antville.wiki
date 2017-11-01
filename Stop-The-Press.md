@@ -1,6 +1,6 @@
 _Antville in the media._
 
-An incomplete collection of articles about or mentioning Antville published in online magazines.
+An incomplete collection of articles about or mentioning Antville published in online magazines or other media.
 
  * **[Feuerzeug, Du](https://volltext.merkur-zeitschrift.de/article/mr_2017_03_0062-0068_0062_01)** ([PDF](files/20170301-merkur.pdf)). A literary column about blogging now and then. Merkur issue 814, March 2017, pp 62–68. _(German)_
 
