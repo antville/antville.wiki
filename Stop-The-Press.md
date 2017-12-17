@@ -6,7 +6,7 @@ An incomplete collection of articles about or mentioning Antville published in o
 
  * **[Get More Fans](https://www.amazon.com/Get-More-Fans-Guide-Business/dp/0988561301/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1513530642&sr=1-1)** ([PDF](files/20150710-get-more-fans.pdf)). The DIY Guide to the New Music Business (2017 Edition). Jesse Cannon,‎ Todd Thomas, Musformation, 10 July 2015, p. 608.
 
- * **[Wege in die moderne Welt: Globalisierung von Staatlichkeit als Kommunikationsgeschichte (Staatlichkeit im Wandel)](http://www.campus.de/buecher-campus-verlag/wissenschaft/politikwissenschaft/wege_in_die_moderne_welt-9704.html)**. Gunnar Folke Schuppert, Campus Verlag, 11 Mai 2015, p. 145. _(German)_
+ * **[Wege in die moderne Welt: Globalisierung von Staatlichkeit als Kommunikationsgeschichte (Staatlichkeit im Wandel)](http://www.campus.de/buecher-campus-verlag/wissenschaft/politikwissenschaft/wege_in_die_moderne_welt-9704.html)**. Gunnar Folke Schuppert, Campus Verlag, 11 May 2015, p. 145. _(German)_
 
  * **[Von Abmahnung bis Zitterwolf: Kleines Lexikon des Bloggens](https://www.spiegel.de/netzwelt/web/von-abmahnung-bis-zitterwolf-kleines-lexikon-des-bloggens-a-906389.html)** ([PDF](files/20130618-spon.pdf)). Ole Reißmann’s “Little Dictionary of Blogging” in Spiegel Online, 18 June 2013. _(German)_
 
