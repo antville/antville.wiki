@@ -2,6 +2,8 @@ _Antville in the media._
 
 An incomplete collection of articles about or mentioning Antville published in online magazines or other media.
 
+ * **[Get More Fans](https://www.amazon.com/Get-More-Fans-Guide-Business/dp/0988561301/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1513530642&sr=1-1)** ([PDF](files/20150710-get-more-fans.pdf)). The DIY Guide to the New Music Business (2017 Edition). Musformation, 10 July 2015, p. 608.
+
  * **[Feuerzeug, Du](https://volltext.merkur-zeitschrift.de/article/mr_2017_03_0062-0068_0062_01)** ([PDF](files/20170301-merkur.pdf)). A literary column about blogging now and then. Merkur issue 814, March 2017, pp 62–68. _(German)_
 
  * **[Wege in die moderne Welt: Globalisierung von Staatlichkeit als Kommunikationsgeschichte (Staatlichkeit im Wandel)](http://www.campus.de/buecher-campus-verlag/wissenschaft/politikwissenschaft/wege_in_die_moderne_welt-9704.html)**. Gunnar Folke Schuppert, Campus Verlag, 11 Mai 2015. _(p. 145, German)_
