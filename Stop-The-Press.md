@@ -2,13 +2,13 @@ _Antville in the media._
 
 An incomplete collection of articles about or mentioning Antville published in online magazines or other media.
 
- * **[Get More Fans](https://www.amazon.com/Get-More-Fans-Guide-Business/dp/0988561301/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1513530642&sr=1-1)** ([PDF](files/20150710-get-more-fans.pdf)). The DIY Guide to the New Music Business (2017 Edition). Musformation, 10 July 2015, p. 608.
+ * **[Feuerzeug, Du](https://volltext.merkur-zeitschrift.de/article/mr_2017_03_0062-0068_0062_01)** ([PDF](files/20170301-merkur.pdf)). A literary column about blogging now and then. Ekkehard Knörer in Merkur issue 814, March 2017, pp. 62–68. _(German)_
 
- * **[Feuerzeug, Du](https://volltext.merkur-zeitschrift.de/article/mr_2017_03_0062-0068_0062_01)** ([PDF](files/20170301-merkur.pdf)). A literary column about blogging now and then. Merkur issue 814, March 2017, pp 62–68. _(German)_
+ * **[Get More Fans](https://www.amazon.com/Get-More-Fans-Guide-Business/dp/0988561301/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1513530642&sr=1-1)** ([PDF](files/20150710-get-more-fans.pdf)). The DIY Guide to the New Music Business (2017 Edition). Jesse Cannon,‎ Todd Thomas, Musformation, 10 July 2015, p. 608.
 
- * **[Wege in die moderne Welt: Globalisierung von Staatlichkeit als Kommunikationsgeschichte (Staatlichkeit im Wandel)](http://www.campus.de/buecher-campus-verlag/wissenschaft/politikwissenschaft/wege_in_die_moderne_welt-9704.html)**. Gunnar Folke Schuppert, Campus Verlag, 11 Mai 2015. _(p. 145, German)_
+ * **[Wege in die moderne Welt: Globalisierung von Staatlichkeit als Kommunikationsgeschichte (Staatlichkeit im Wandel)](http://www.campus.de/buecher-campus-verlag/wissenschaft/politikwissenschaft/wege_in_die_moderne_welt-9704.html)**. Gunnar Folke Schuppert, Campus Verlag, 11 Mai 2015, p. 145. _(German)_
 
- * **[Von Abmahnung bis Zitterwolf: Kleines Lexikon des Bloggens](https://www.spiegel.de/netzwelt/web/von-abmahnung-bis-zitterwolf-kleines-lexikon-des-bloggens-a-906389.html)** ([PDF](files/20130618-spon.pdf)). Ole Reißmann’s “Little Dictionary of Blogging”. Spiegel Online, 18 June 2013. _(German)_
+ * **[Von Abmahnung bis Zitterwolf: Kleines Lexikon des Bloggens](https://www.spiegel.de/netzwelt/web/von-abmahnung-bis-zitterwolf-kleines-lexikon-des-bloggens-a-906389.html)** ([PDF](files/20130618-spon.pdf)). Ole Reißmann’s “Little Dictionary of Blogging” in Spiegel Online, 18 June 2013. _(German)_
 
  * **[10 Blogsysteme im Test](http://www.computerwoche.de/a/10-blogsysteme-im-test,2519819,3)** ([PDF](files/20120815-computerwoche.pdf)). “Platz 7 – Antville.org: Die Queen Mum der Blogdienste”. Computerwoche, 15 August 2012. _(German)_
 
@@ -17,6 +17,8 @@ An incomplete collection of articles about or mentioning Antville published in o
  * **[Praxis der Weblog-Software-Entwicklung. Fallstudien zu »blogger.com« und »antville.org«](https://www.waxmann.com/waxmann-buecher/?no_cache=1&tx_p2waxmann_pi2%5Bbuchnr%5D=2179&tx_p2waxmann_pi2%5Baction%5D=show&tx_p2waxmann_pi2%5Bcontroller%5D=Buch&cHash=f084eab809652177a7bb3cf4bc551e98)** ([preview](https://books.google.de/books?id=9fNEAAAAQBAJ&lpg=PA256&dq=antville&pg=PA255#v=onepage&q=antville&f=false)). Wolfgang Zeglovits in »Bilder, Bücher, Bytes. Zur Medialität des Alltags.« by Michael Simon, Anne-Christin Lux et al. (ed.), Waxmann 2009. _(German)_
 
  * **[Curating the Best of the Web: Video](http://bits.blogs.nytimes.com/2009/05/15/curating-the-best-of-the-web-video/)** ([PDF](files/20090515-nyt.pdf)). Jenny Wortham recommends videos.antville.org as “quirky pool of recent indie-rock videos and a fantastic mixture of remixes and mash-ups culled from the Web”. New York Times, 15 May 2009.
+
+ * **[Identifying and Analysing Germany’s Top Blogs](http://www.springer.com/de/book/9783540858447?wt_mc=GoogleBooks.GoogleBooks.3.EN&token=gbgen#otherversion=9783540858454)** ([preview](https://books.google.at/books?id=ECSqCAAAQBAJ&pg=PA116&lpg=PA116&dq=KI+2008:+Advances+in+Artificial+Intelligence+antville&source=bl&ots=b6d-j82dDb&sig=Zvd9KcdTJtNKxM79323AGl9QwXQ&hl=en&sa=X&ved=0ahUKEwji1_-B9JHYAhWOmLQKHdkjBjQQ6AEIJzAA#v=onepage&q=KI%202008%3A%20Advances%20in%20Artificial%20Intelligence%20antville&f=false)). Obradovič, Darko (et al.) in KI 2008: Advances in Artificial Intelligence, 31st Annual German Conference on AI, KI 2008, Kaiserslautern, Germany, September 23–26, 2008, Proceedings. 
 
  * **[Unser Eigenheim im Web](http://www.fuzo-archiv.at/artikel/207170v2)** ([PDF](files/20070717-futurezone.pdf)). About Antville Summer Of Code. ORF.at Futurezone, 17 July 2007. _(German)_
 
