@@ -1,4 +1,4 @@
-> ⚠️ This Claustra has been discontinued and is not supported by Antville, anymore.
+> ⚠️ The Connect Claustra has been discontinued and is not supported by Antville, anymore.
 
 _User Documentation of the Connect Claustra._
 
