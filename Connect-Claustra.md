@@ -1,3 +1,5 @@
+> ⚠️ This Claustra is deprecated and not supported by Antville, anymore.
+
 _User Documentation of the Connect Claustra._
 
 The Antville Connect Claustra provides means to login to an Antville installation by using third-party services.
