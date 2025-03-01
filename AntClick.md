@@ -4,7 +4,7 @@ _The lightweight all-in-one package which contains everything you need..._
 
 Supposing you have a Java Runtime Environment installed, you just need to:
 
- * [Download](https://github.com/antville/antville/releases) the package (~ 6 MB)
+ * [Download](https://code.host.antville.org/antville/antville/releases) the package (~ 6 MB)
  * Unzip it
  * Start it – either by clicking `start.bat` on a Windows machine or `start.sh` on Linux and Mac OS X
  * Point your browser to http://localhost:8080. 
@@ -14,7 +14,7 @@ You should see the typical Antville start page where you need to register a prim
 To stop AntClick, simply close the terminal window.
 
 We warmly welcome your feedback! Please let us know what you think of the software 
-via the developers mailing list or by posting to the [support blog](https://help.antville.org), noting your version number of AntClick. In case you find a bug, an entry at the [issue tracker](https://github.com/antville/antville/issues) would be appreciated.
+via the developers mailing list or by posting to the [support blog](https://help.antville.org), noting your version number of AntClick. In case you find a bug, an entry at the [issue tracker](https://code.host.antville.org/antville/antville/issues) would be appreciated.
 
 ***
 <sup>1</sup> Please be aware that AntClick may not be suitable for production purposes.

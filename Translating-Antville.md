@@ -8,11 +8,11 @@ http://www.poedit.net/download.php
 
 ## Creating the Translation File
 
-Run Poedit and follow the depicted path. (_Note:_ If your language is already available as PO file in the [i18n directory](https://github.com/antville/antville/tree/master/i18n) please jump directly to the section about translating a PO file.)
+Run Poedit and follow the depicted path. (_Note:_ If your language is already available as PO file in the [i18n directory](https://code.host.antville.org/antville/antville/tree/master/i18n) please jump directly to the section about translating a PO file.)
 
 [[images/i18n/new-catalog-menu.png]]
 
-The file `antville.pot` is located in the Antville installation directory under `apps/antville/i18n` or you can get the latest version from the Subversion [code repository] (https://github.com/antville/antville/tree/master/i18n/antville.pot) (ie. by right-clicking the link and downloading the file to your local hard disk).
+The file `antville.pot` is located in the Antville installation directory under `apps/antville/i18n` or you can get the latest version from the Subversion [code repository] (https://code.host.antville.org/antville/antville/tree/master/i18n/antville.pot) (ie. by right-clicking the link and downloading the file to your local hard disk).
 
 [[images/i18n/new-catalog-dialog.png]]
 

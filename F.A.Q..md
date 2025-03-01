@@ -8,7 +8,7 @@ This is a list of questions being asked from time to time (but then again probab
 
 _(Note: This section needs an update.)_
 
-Antville features the whole set of functionality needed for weblogs plus a number of advanced possibilities that make it distinguishable, eg. it supports _any_ language, the structure of stories can be changed freely (no more limitation to just a title and a text body), stories can be labelled with multiple tags, it provides many options for image and file handling, has a simple search engine integrated, comes with RSS feeds, user management and so on... Antville’s [list of features](https://github.com/antville/antville/wiki/Features) is long, but the best thing is: even it offers all these possibilities it is still designed in a way that makes it easy to use.
+Antville features the whole set of functionality needed for weblogs plus a number of advanced possibilities that make it distinguishable, eg. it supports _any_ language, the structure of stories can be changed freely (no more limitation to just a title and a text body), stories can be labelled with multiple tags, it provides many options for image and file handling, has a simple search engine integrated, comes with RSS feeds, user management and so on... Antville’s [list of features](https://code.host.antville.org/antville/antville/wiki/Features) is long, but the best thing is: even it offers all these possibilities it is still designed in a way that makes it easy to use.
 
 ### Is Antville a weblog hosting service?
 
@@ -16,7 +16,7 @@ Yes and no: Antville is the name of the software, but Antville.org in fact is se
 
 ### Can I install and run Antville on my own computer?
 
-Antville and Helma both run on top of any operating system that supports Java 2 (Linux, Mac OS X, Windows 2000/XP/Vista/7). Thus, provided that you already have Helma Object Publisher running on your machine, simply [download the latest release](https://github.com/antville/antville/releases) and follow the instructions in the [INSTALL file](https://github.com/antville/antville/blob/master/INSTALL.md).
+Antville and Helma both run on top of any operating system that supports Java 2 (Linux, Mac OS X, Windows 2000/XP/Vista/7). Thus, provided that you already have Helma Object Publisher running on your machine, simply [download the latest release](https://code.host.antville.org/antville/antville/releases) and follow the instructions in the [INSTALL file](https://code.host.antville.org/antville/antville/blob/main/INSTALL.md).
 
 For your personal setup or if you just want to give Antville a try, anyway, we provide a standalone distribution called [AboutAntclick AntClick] which contains everything you need (except Java): Helma, Antville, a web server and a relational database. It is really easy to install and just takes a click to start it, all of the configuration can be done from within your browser.
 
@@ -24,7 +24,7 @@ For larger setups (e.g. hosting services like Antville.org) we recommend to inst
 
 ### Who else is using Antville?
 
-Besides Antville.org there are a number of bigger sites providing similar services as well as a bunch of private weblogs base on Antville. Those we know about are compiled into the list of [sites based on Antville](https://github.com/antville/antville/wiki/Sites).
+Besides Antville.org there are a number of bigger sites providing similar services as well as a bunch of private weblogs base on Antville. Those we know about are compiled into the list of [sites based on Antville](https://code.host.antville.org/antville/antville/wiki/Sites).
 
 ### How does Antville differ from other tools like blogger.com?
 
@@ -51,7 +51,7 @@ Well, how about this one: if you should not have realized yet, the last word her
 
 Second, this is an open source weblog system, free of charge. It can be widely used  by communities setting up their own Antville server or by users pushing their provider to put weblog hosting into their portfolio (instead of free webspace). Antville is easy to install, to maintain and to use, so why not spread the news that people start to create and develop their _own_ hosting service?
 
-And last but not least: The Antville community is one swell brick of a community, really lovable, which already funded its own server hardware, supported further development during the [Antville Summer Of Code 2007](https://github.com/antville/antville/wiki/Summer-Of-Code) and meanwhile pay the hosting bills with their regular donations to the Antville Verein (association).
+And last but not least: The Antville community is one swell brick of a community, really lovable, which already funded its own server hardware, supported further development during the [Antville Summer Of Code 2007](https://code.host.antville.org/antville/antville/wiki/Summer-Of-Code) and meanwhile pay the hosting bills with their regular donations to the Antville Verein (association).
 
 ## Technical Questions
 
@@ -61,17 +61,17 @@ It does in fact really well, to avoid saying excellent. From the beginning Antvi
 
 ### Does Antville speak my language, too?
 
-Of course it does! Well, if your language is not included in the list of supported languages already, it might be a little bit harder to make Antville speak your language – but it certainly is possible to [translate Antville](https://github.com/antville/antville/wiki/Translating-Antville) into any language out there, even dialects and conlangs. Someone just has to do the translation which actually could not be easier following the TranslatingAntville tutorial.
+Of course it does! Well, if your language is not included in the list of supported languages already, it might be a little bit harder to make Antville speak your language – but it certainly is possible to [translate Antville](https://code.host.antville.org/antville/antville/wiki/Translating-Antville) into any language out there, even dialects and conlangs. Someone just has to do the translation which actually could not be easier following the TranslatingAntville tutorial.
 
 ### The translation of Antville in my language sucks, what can I do?
 
-Please help improving the translations of Antville. The [translation tutorial](https://github.com/antville/antville/wiki/Translating-Antville) guides you through the process, step by step.
+Please help improving the translations of Antville. The [translation tutorial](https://code.host.antville.org/antville/antville/wiki/Translating-Antville) guides you through the process, step by step.
 
 ### I am already running an Antville installation. How do I upgrade?
 
 As of version 1.2, Antville broke backwards-compatibility out of sheer necessity to make it easier to maintain and develop for a small group of programmers (think 1 person in average).
 
-However, there is an [updater application](https://github.com/antville/antville/tree/master/extra) in the `extras` directory which contains everything that was necessary to upgrade Antville.org from 1.1 to 1.2. 
+However, there is an [updater application](https://code.host.antville.org/antville/antville/tree/master/extra) in the `extras` directory which contains everything that was necessary to upgrade Antville.org from 1.1 to 1.2. 
 
 As this upgrade was a very specific one – and other installations might be specific ones on their own – what has worked for Antville.org might not work for other Antville installs.
 

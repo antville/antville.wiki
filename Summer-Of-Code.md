@@ -2,7 +2,7 @@ _Trying to get Antville back on the track._
 
 After Antville was being in maintenance limbo for quite some time, Tobi Schäfer decided to put his [hands back on Antville development](https://tobi.antville.org/stories/1634995/).
 
-Similar to the [Antville ServerFund in 2002](https://github.com/antville/antville/wiki/Server-Fund) which made it possible to buy new hardware it then was the time to afford overdue revisions of the software based on donations: “no altruistic approach, anymore.”
+Similar to the [Antville ServerFund in 2002](https://code.host.antville.org/antville/antville/wiki/Server-Fund) which made it possible to buy new hardware it then was the time to afford overdue revisions of the software based on donations: “no altruistic approach, anymore.”
 
 As extra reward the whole development process should become more open and more intelligible which was fairly achieved.
 
