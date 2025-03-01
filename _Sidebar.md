@@ -1,7 +1,7 @@
 **Quick Downloads**  
-[AntClick 1.5](https://github.com/antville/antville/releases/download/release-1.5/antclick-1.5.zip) .zip  
-[Antville 1.5](https://github.com/antville/antville/releases/download/release-1.5/antville-1.5.tbz) .tbz  
-[All Releases…](https://github.com/antville/antville/releases)
+[AntClick 1.6](https://code.host.antville.org/antville/antville/releases/download/1.6.0/antclick-1.6.zip).zip  
+[Antville 1.6](https://code.host.antville.org/antville/antville/releases/download/1.6.0/antville-1.6.tgz).tgz  
+[All Releases…](https://code.host.antville.org/antville/antville/releases)
 
 **Selected Wiki Pages**  
 [[AntClick]]  
@@ -23,4 +23,4 @@ API Reference
 [German Wikipedia Entry](https://de.wikipedia.org/wiki/Antville)  
 
 **Code License**  
-[Apache License 2.0](https://github.com/antville/antville/blob/master/legal/antville.txt)
+[Apache License 2.0](https://code.host.antville.org/antville/antville/blob/main/legal/antville.txt)
